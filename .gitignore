@@ -1,0 +1,23 @@
+
+# Maven build output
+**/target/
+
+# Application logs
+*.log
+
+# NetBeans private settings
+**/nbproject/private/
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# Local video library
+streamingserver/videos/
+
+# Operating system files
+.DS_Store
+Thumbs.db
